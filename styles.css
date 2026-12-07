@@ -120,8 +120,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--foco);outline-offse
 
 /* Sobre */
 .sobre{background:var(--cartao);border-top:1px solid var(--borda)}
-.sobre-in{max-width:1180px;margin:0 auto;padding:clamp(40px,6vw,88px) max(4vw,16px)}
-.sobre-texto{max-width:760px}
+.sobre-in{max-width:1180px;margin:0 auto;padding:clamp(40px,6vw,88px) max(4vw,16px);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px);align-items:center}
 .sobre-foto{margin:0;position:relative}
 .sobre-foto{max-width:420px;justify-self:center;width:100%}
 .sobre-foto::before{content:"";position:absolute;inset:16px -16px -16px 16px;border-radius:50%;background:var(--folha);opacity:.55}
