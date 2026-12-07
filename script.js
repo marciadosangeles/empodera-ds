@@ -107,17 +107,5 @@
     g.src = 'https://gc.zgo.at/count.js';
     g.dataset.goatcounter = 'https://marciadosangeles.goatcounter.com/count';
     document.body.appendChild(g);
-
-    const contador = document.getElementById('contador-visitas');
-    if (contador) {
-      fetch('https://marciadosangeles.goatcounter.com/counter/' + encodeURIComponent('/empodera-ds/') + '.json')
-        .then((r) => (r.ok ? r.json() : null))
-        .then((d) => {
-          if (!d || !d.count) return;
-          contador.textContent = String(d.count).replace(/,/g, '.') + ' visitas à página inicial';
-          contador.hidden = false;
-        })
-        .catch(() => {});
-    }
   }
 }
